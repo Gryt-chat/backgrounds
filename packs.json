@@ -3,75 +3,83 @@
   {
    "id": "gryt-city",
    "name": "Gryt City",
+   "howItWasMade": "prompts/gryt-city/README.md",
+   "references": [
+    "prompts/gryt-city/references/gryt-whole.png",
+    "prompts/gryt-city/references/owls-1.png",
+    "prompts/gryt-city/references/owls-2.png",
+    "prompts/gryt-city/references/owls-3.png",
+    "prompts/gryt-city/references/owls-4.png"
+   ],
    "pictures": [
     {
      "file": "pictures/gryt-city/01-City/01-Gryt-City.webp",
      "name": "Gryt City",
      "group": "City",
-     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "prompt": "1. THE CITY\n\nPaint Gryt City, a cosy city where only owls live, seen from above at an angle. Fill the whole picture with little stories: owls in tiny cars stuck in traffic, sharing coffee on a bench, walking dogs, snails and ducks, delivering parcels, hanging laundry between crooked houses, a market, a tram, rooftop gardens, a canal with boats. Gryt, the violet owl, is somewhere in the crowd, a bit hard to find. Surprise me.\n\nThe attached pictures show Gryt and 100 residents. Use as many as you like, with their colours, hats, glasses and clothes.\n\nHow the owls work: one big round body like a beanbag. Wings are their arms. They bend at the elbow and end in a round mitten without fingers, and they hold everything with them. No legs, just two small round feet with three toes under the belly. A little tuft of tail. The beak never opens. The eyes do all the acting: round dots, half closed when unimpressed, small arcs when happy.\n\nStyle: drawn by hand with a soft black brush pen, slightly uneven lines, very few details. Then painted in gouache: flat matte colour that doesn't quite reach the lines, dry brush edges. Not glossy, not 3D, no feather texture. 16:9, as large as you can. No readable text.",
      "model": "Astra 6.3 Medium"
     },
     {
      "file": "pictures/gryt-city/01-City/02-Coffee-in-the-Rain.webp",
      "name": "Coffee in the Rain",
      "group": "City",
-     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "prompt": "2. A MOMENT FROM IT (same chat)\n\nSame city, same owls, same style. Go down to street level and paint one moment from it: two owls sharing a coffee in the rain, one umbrella between them.\n\nMore moments: ducks stopping traffic. The night tram, half asleep. A rooftop party with a terrible band. An old owl walking a very slow snail. The market at dawn. A parcel owl going downhill too fast. Gryt in the radio tower, talking to the whole city.",
      "model": "Astra 6.3 Medium"
     },
     {
      "file": "pictures/gryt-city/01-City/03-Duck-Crossing.webp",
      "name": "Duck Crossing",
      "group": "City",
-     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "prompt": "2. A MOMENT FROM IT (same chat)\n\nSame city, same owls, same style. Go down to street level and paint one moment from it: two owls sharing a coffee in the rain, one umbrella between them.\n\nMore moments: ducks stopping traffic. The night tram, half asleep. A rooftop party with a terrible band. An old owl walking a very slow snail. The market at dawn. A parcel owl going downhill too fast. Gryt in the radio tower, talking to the whole city.",
      "model": "Astra 6.3 Medium"
     },
     {
      "file": "pictures/gryt-city/01-City/04-Night-Tram.webp",
      "name": "Night Tram",
      "group": "City",
-     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "prompt": "2. A MOMENT FROM IT (same chat)\n\nSame city, same owls, same style. Go down to street level and paint one moment from it: two owls sharing a coffee in the rain, one umbrella between them.\n\nMore moments: ducks stopping traffic. The night tram, half asleep. A rooftop party with a terrible band. An old owl walking a very slow snail. The market at dawn. A parcel owl going downhill too fast. Gryt in the radio tower, talking to the whole city.",
      "model": "Astra 6.3 Medium"
     },
     {
      "file": "pictures/gryt-city/01-City/05-Rooftop-Band.webp",
      "name": "Rooftop Band",
      "group": "City",
-     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "prompt": "2. A MOMENT FROM IT (same chat)\n\nSame city, same owls, same style. Go down to street level and paint one moment from it: two owls sharing a coffee in the rain, one umbrella between them.\n\nMore moments: ducks stopping traffic. The night tram, half asleep. A rooftop party with a terrible band. An old owl walking a very slow snail. The market at dawn. A parcel owl going downhill too fast. Gryt in the radio tower, talking to the whole city.",
      "model": "Astra 6.3 Medium"
     },
     {
      "file": "pictures/gryt-city/01-City/06-Slow-Snail.webp",
      "name": "Slow Snail",
      "group": "City",
-     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "prompt": "2. A MOMENT FROM IT (same chat)\n\nSame city, same owls, same style. Go down to street level and paint one moment from it: two owls sharing a coffee in the rain, one umbrella between them.\n\nMore moments: ducks stopping traffic. The night tram, half asleep. A rooftop party with a terrible band. An old owl walking a very slow snail. The market at dawn. A parcel owl going downhill too fast. Gryt in the radio tower, talking to the whole city.",
      "model": "Astra 6.3 Medium"
     },
     {
      "file": "pictures/gryt-city/01-City/07-Dawn-Market.webp",
      "name": "Dawn Market",
      "group": "City",
-     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "prompt": "2. A MOMENT FROM IT (same chat)\n\nSame city, same owls, same style. Go down to street level and paint one moment from it: two owls sharing a coffee in the rain, one umbrella between them.\n\nMore moments: ducks stopping traffic. The night tram, half asleep. A rooftop party with a terrible band. An old owl walking a very slow snail. The market at dawn. A parcel owl going downhill too fast. Gryt in the radio tower, talking to the whole city.",
      "model": "Astra 6.3 Medium"
     },
     {
      "file": "pictures/gryt-city/01-City/08-Downhill-Delivery.webp",
      "name": "Downhill Delivery",
      "group": "City",
-     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "prompt": "2. A MOMENT FROM IT (same chat)\n\nSame city, same owls, same style. Go down to street level and paint one moment from it: two owls sharing a coffee in the rain, one umbrella between them.\n\nMore moments: ducks stopping traffic. The night tram, half asleep. A rooftop party with a terrible band. An old owl walking a very slow snail. The market at dawn. A parcel owl going downhill too fast. Gryt in the radio tower, talking to the whole city.",
      "model": "Astra 6.3 Medium"
     },
     {
      "file": "pictures/gryt-city/01-City/09-Gryt-on-Air.webp",
      "name": "Gryt on Air",
      "group": "City",
-     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "prompt": "2. A MOMENT FROM IT (same chat)\n\nSame city, same owls, same style. Go down to street level and paint one moment from it: two owls sharing a coffee in the rain, one umbrella between them.\n\nMore moments: ducks stopping traffic. The night tram, half asleep. A rooftop party with a terrible band. An old owl walking a very slow snail. The market at dawn. A parcel owl going downhill too fast. Gryt in the radio tower, talking to the whole city.",
      "model": "Astra 6.3 Medium"
     },
     {
      "file": "pictures/gryt-city/01-City/10-The-Endless-Scarf.webp",
      "name": "The Endless Scarf",
      "group": "City",
-     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "prompt": "3. SURPRISE ME (same chat)\n\nSame city, same owls, same style. Paint a moment I haven't thought of. Different place, different owls, different time of day.",
      "model": "Astra 6.3 Medium"
     },
     {
