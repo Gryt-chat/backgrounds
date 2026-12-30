@@ -5,7 +5,7 @@ All 50 pictures came out of one chat with Astra 6.3 Medium. This folder has ever
 ## What went in
 
 - `references/` has Gryt's owl designs: Gryt on its own, and 100 residents on four sheets. The prompt asks the model to use them.
-- `prompts.txt` is the prompt file we wrote. It describes the city, how the owls are built and the painting style. We took one person's name out of it. None of their drawings were used, and the five pictures in `references/` are everything the model got.
+- `prompts.txt` is the prompt file we wrote with Claude, an AI assistant. It describes the city, how the owls are built and the painting style. We've left out two setup lines at the top about which pictures to attach. The five pictures in `references/` are everything the model got.
 
 ## The chat
 
@@ -32,6 +32,6 @@ That made pictures 11 to 50. It sorted all 50 into the five groups, with the fir
 
 ## Who did what
 
-We gave it the owl designs, wrote the prompt file and sent those two messages. The model picked the topics for 11 to 50, named all 50 pictures and painted every one of them. We didn't edit any picture. The only change was converting them from PNG to WebP.
+We gave it the owl designs, wrote the prompt file with Claude's help and sent those two messages. The model picked the topics for 11 to 50, named all 50 pictures and painted every one of them. We didn't edit any picture. The only change was converting them from PNG to WebP.
 
 `packs.json` gives each picture the prompt it came from.
