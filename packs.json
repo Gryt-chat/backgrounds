@@ -1,0 +1,360 @@
+{
+ "packs": [
+  {
+   "id": "gryt-city",
+   "name": "Gryt City",
+   "pictures": [
+    {
+     "file": "pictures/gryt-city/01-City/01-Gryt-City.webp",
+     "name": "Gryt City",
+     "group": "City",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/01-City/02-Coffee-in-the-Rain.webp",
+     "name": "Coffee in the Rain",
+     "group": "City",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/01-City/03-Duck-Crossing.webp",
+     "name": "Duck Crossing",
+     "group": "City",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/01-City/04-Night-Tram.webp",
+     "name": "Night Tram",
+     "group": "City",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/01-City/05-Rooftop-Band.webp",
+     "name": "Rooftop Band",
+     "group": "City",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/01-City/06-Slow-Snail.webp",
+     "name": "Slow Snail",
+     "group": "City",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/01-City/07-Dawn-Market.webp",
+     "name": "Dawn Market",
+     "group": "City",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/01-City/08-Downhill-Delivery.webp",
+     "name": "Downhill Delivery",
+     "group": "City",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/01-City/09-Gryt-on-Air.webp",
+     "name": "Gryt on Air",
+     "group": "City",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/01-City/10-The-Endless-Scarf.webp",
+     "name": "The Endless Scarf",
+     "group": "City",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/02-Spring/11-First-Crocus.webp",
+     "name": "First Crocus",
+     "group": "Spring",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/02-Spring/12-Easter-Egg-Hunt.webp",
+     "name": "Easter Egg Hunt",
+     "group": "Spring",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/02-Spring/13-Egg-Painters.webp",
+     "name": "Egg Painters",
+     "group": "Spring",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/02-Spring/14-Blossom-Ferry.webp",
+     "name": "Blossom Ferry",
+     "group": "Spring",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/02-Spring/15-Puddle-Champions.webp",
+     "name": "Puddle Champions",
+     "group": "Spring",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/02-Spring/16-Kite-Rescue.webp",
+     "name": "Kite Rescue",
+     "group": "Spring",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/02-Spring/17-Rooftop-Greenhouse.webp",
+     "name": "Rooftop Greenhouse",
+     "group": "Spring",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/02-Spring/18-Library-Nest.webp",
+     "name": "Library Nest",
+     "group": "Spring",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/02-Spring/19-Duckling-Regatta.webp",
+     "name": "Duckling Regatta",
+     "group": "Spring",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/02-Spring/20-May-Day.webp",
+     "name": "May Day",
+     "group": "Spring",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/03-Summer/21-Sandcastle-City.webp",
+     "name": "Sandcastle City",
+     "group": "Summer",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/03-Summer/22-Ice-Cream-Emergency.webp",
+     "name": "Ice Cream Emergency",
+     "group": "Summer",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/03-Summer/23-Lily-Pond.webp",
+     "name": "Lily Pond",
+     "group": "Summer",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/03-Summer/24-Firefly-Camp.webp",
+     "name": "Firefly Camp",
+     "group": "Summer",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/03-Summer/25-Watermelon-Picnic.webp",
+     "name": "Watermelon Picnic",
+     "group": "Summer",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/03-Summer/26-Lighthouse-Keeper.webp",
+     "name": "Lighthouse Keeper",
+     "group": "Summer",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/03-Summer/27-Hammock-Nap.webp",
+     "name": "Hammock Nap",
+     "group": "Summer",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/03-Summer/28-Midnight-Sun.webp",
+     "name": "Midnight Sun",
+     "group": "Summer",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/03-Summer/29-Bubble-Festival.webp",
+     "name": "Bubble Festival",
+     "group": "Summer",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/03-Summer/30-Outdoor-Cinema.webp",
+     "name": "Outdoor Cinema",
+     "group": "Summer",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/04-Autumn/31-First-School-Day.webp",
+     "name": "First School Day",
+     "group": "Autumn",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/04-Autumn/32-Apple-Pickers.webp",
+     "name": "Apple Pickers",
+     "group": "Autumn",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/04-Autumn/33-Leaf-Pile.webp",
+     "name": "Leaf Pile",
+     "group": "Autumn",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/04-Autumn/34-Mushroom-Walk.webp",
+     "name": "Mushroom Walk",
+     "group": "Autumn",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/04-Autumn/35-Pumpkin-Express.webp",
+     "name": "Pumpkin Express",
+     "group": "Autumn",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/04-Autumn/36-Halloween-Doorstep.webp",
+     "name": "Halloween Doorstep",
+     "group": "Autumn",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/04-Autumn/37-Pumpkin-Carvers.webp",
+     "name": "Pumpkin Carvers",
+     "group": "Autumn",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/04-Autumn/38-Moonlit-Costumes.webp",
+     "name": "Moonlit Costumes",
+     "group": "Autumn",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/04-Autumn/39-Cinnamon-Buns.webp",
+     "name": "Cinnamon Buns",
+     "group": "Autumn",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/04-Autumn/40-Blanket-Fort.webp",
+     "name": "Blanket Fort",
+     "group": "Autumn",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/05-Winter/41-First-Skates.webp",
+     "name": "First Skates",
+     "group": "Winter",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/05-Winter/42-Snow-Owl.webp",
+     "name": "Snow Owl",
+     "group": "Winter",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/05-Winter/43-Sled-Ride.webp",
+     "name": "Sled Ride",
+     "group": "Winter",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/05-Winter/44-Northern-Lights.webp",
+     "name": "Northern Lights",
+     "group": "Winter",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/05-Winter/45-Christmas-Tree.webp",
+     "name": "Christmas Tree",
+     "group": "Winter",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/05-Winter/46-Gingerbread-Town.webp",
+     "name": "Gingerbread Town",
+     "group": "Winter",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/05-Winter/47-Christmas-Market.webp",
+     "name": "Christmas Market",
+     "group": "Winter",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/05-Winter/48-Secret-Santa.webp",
+     "name": "Secret Santa",
+     "group": "Winter",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/05-Winter/49-Christmas-Morning.webp",
+     "name": "Christmas Morning",
+     "group": "Winter",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    },
+    {
+     "file": "pictures/gryt-city/05-Winter/50-New-Year.webp",
+     "name": "New Year",
+     "group": "Winter",
+     "prompt": "Can you generate like 50 backgrounds total? you find good topics to use. We need a ton of cute wallpapers from the lives of these owls. Also other seasons like christmas and summer and winter and so on, easter maybe or halloween and so on\nand you can also draw kid birds btw... smaller versions of them?",
+     "model": "Astra 6.3 Medium"
+    }
+   ]
+  }
+ ]
+}
