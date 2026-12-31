@@ -13,27 +13,6 @@
    ],
    "pictures": [
     {
-     "file": "pictures/gryt-city/01-City/01-Morning-Rush.webp",
-     "name": "Morning Rush",
-     "group": "City",
-     "prompt": "Btw I actually think the city pack is quite trash. Can we redo it entirely? you dont have to follow their prompts, I want you to decide what they should include... Based on your later generations now, they are all fantastic.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/gryt-city/01-City/02-Moving-Day.webp",
-     "name": "Moving Day",
-     "group": "City",
-     "prompt": "Btw I actually think the city pack is quite trash. Can we redo it entirely? you dont have to follow their prompts, I want you to decide what they should include... Based on your later generations now, they are all fantastic.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/gryt-city/01-City/03-Last-Croissant.webp",
-     "name": "Last Croissant",
-     "group": "City",
-     "prompt": "Btw I actually think the city pack is quite trash. Can we redo it entirely? you dont have to follow their prompts, I want you to decide what they should include... Based on your later generations now, they are all fantastic.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
      "file": "pictures/gryt-city/01-City/04-Skyline-Swing.webp",
      "name": "Skyline Swing",
      "group": "City",
@@ -43,41 +22,6 @@
     {
      "file": "pictures/gryt-city/01-City/05-Little-Divers.webp",
      "name": "Little Divers",
-     "group": "City",
-     "prompt": "Btw I actually think the city pack is quite trash. Can we redo it entirely? you dont have to follow their prompts, I want you to decide what they should include... Based on your later generations now, they are all fantastic.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/gryt-city/01-City/06-Sunday-Flea-Market.webp",
-     "name": "Sunday Flea Market",
-     "group": "City",
-     "prompt": "Btw I actually think the city pack is quite trash. Can we redo it entirely? you dont have to follow their prompts, I want you to decide what they should include... Based on your later generations now, they are all fantastic.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/gryt-city/01-City/07-Rooftop-Pool.webp",
-     "name": "Rooftop Pool",
-     "group": "City",
-     "prompt": "Btw I actually think the city pack is quite trash. Can we redo it entirely? you dont have to follow their prompts, I want you to decide what they should include... Based on your later generations now, they are all fantastic.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/gryt-city/01-City/08-Window-Orchestra.webp",
-     "name": "Window Orchestra",
-     "group": "City",
-     "prompt": "Btw I actually think the city pack is quite trash. Can we redo it entirely? you dont have to follow their prompts, I want you to decide what they should include... Based on your later generations now, they are all fantastic.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/gryt-city/01-City/09-Underground.webp",
-     "name": "Underground",
-     "group": "City",
-     "prompt": "Btw I actually think the city pack is quite trash. Can we redo it entirely? you dont have to follow their prompts, I want you to decide what they should include... Based on your later generations now, they are all fantastic.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/gryt-city/01-City/10-The-Big-Wheel.webp",
-     "name": "The Big Wheel",
      "group": "City",
      "prompt": "Btw I actually think the city pack is quite trash. Can we redo it entirely? you dont have to follow their prompts, I want you to decide what they should include... Based on your later generations now, they are all fantastic.",
      "model": "Astra 6.3 Medium"
@@ -377,20 +321,6 @@
    ],
    "pictures": [
     {
-     "file": "pictures/medieval-kingdom/Medieval-Kingdom/051-Drawbridge-Ducklings.webp",
-     "name": "Drawbridge Ducklings",
-     "group": "Medieval Kingdom",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/medieval-kingdom/Medieval-Kingdom/052-The-Little-Knight.webp",
-     "name": "The Little Knight",
-     "group": "Medieval Kingdom",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
      "file": "pictures/medieval-kingdom/Medieval-Kingdom/053-Snail-Joust.webp",
      "name": "Snail Joust",
      "group": "Medieval Kingdom",
@@ -412,20 +342,6 @@
      "model": "Astra 6.3 Medium"
     },
     {
-     "file": "pictures/medieval-kingdom/Medieval-Kingdom/056-Market-Day.webp",
-     "name": "Market Day",
-     "group": "Medieval Kingdom",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/medieval-kingdom/Medieval-Kingdom/057-Tower-Haircut.webp",
-     "name": "Tower Haircut",
-     "group": "Medieval Kingdom",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
      "file": "pictures/medieval-kingdom/Medieval-Kingdom/058-The-Scribe.webp",
      "name": "The Scribe",
      "group": "Medieval Kingdom",
@@ -435,27 +351,6 @@
     {
      "file": "pictures/medieval-kingdom/Medieval-Kingdom/059-Falconer.webp",
      "name": "Falconer",
-     "group": "Medieval Kingdom",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/medieval-kingdom/Medieval-Kingdom/060-Bard-at-Sunset.webp",
-     "name": "Bard at Sunset",
-     "group": "Medieval Kingdom",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/medieval-kingdom/Medieval-Kingdom/061-Castle-Laundry.webp",
-     "name": "Castle Laundry",
-     "group": "Medieval Kingdom",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/medieval-kingdom/Medieval-Kingdom/062-Crown-and-Crumbs.webp",
-     "name": "Crown and Crumbs",
      "group": "Medieval Kingdom",
      "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
      "model": "Astra 6.3 Medium"
@@ -477,20 +372,6 @@
     {
      "file": "pictures/medieval-kingdom/Medieval-Kingdom/065-Siege-of-Pillows.webp",
      "name": "Siege of Pillows",
-     "group": "Medieval Kingdom",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/medieval-kingdom/Medieval-Kingdom/066-The-Tapestry.webp",
-     "name": "The Tapestry",
-     "group": "Medieval Kingdom",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/medieval-kingdom/Medieval-Kingdom/067-Castle-Kitchen.webp",
-     "name": "Castle Kitchen",
      "group": "Medieval Kingdom",
      "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
      "model": "Astra 6.3 Medium"
@@ -566,13 +447,6 @@
      "model": "Astra 6.3 Medium"
     },
     {
-     "file": "pictures/nordic-fantasy/Nordic-Fantasy/076-Hot-Springs.webp",
-     "name": "Hot Springs",
-     "group": "Nordic Fantasy",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
      "file": "pictures/nordic-fantasy/Nordic-Fantasy/077-Northern-Forge.webp",
      "name": "Northern Forge",
      "group": "Nordic Fantasy",
@@ -582,13 +456,6 @@
     {
      "file": "pictures/nordic-fantasy/Nordic-Fantasy/078-Troll-Bridge.webp",
      "name": "Troll Bridge",
-     "group": "Nordic Fantasy",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/nordic-fantasy/Nordic-Fantasy/079-Longhouse-Feast.webp",
-     "name": "Longhouse Feast",
      "group": "Nordic Fantasy",
      "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
      "model": "Astra 6.3 Medium"
@@ -662,13 +529,6 @@
      "group": "Nordic Fantasy",
      "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
      "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/nordic-fantasy/Nordic-Fantasy/090-Sky-Whale.webp",
-     "name": "Sky Whale",
-     "group": "Nordic Fantasy",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
     }
    ]
   },
@@ -685,29 +545,8 @@
    ],
    "pictures": [
     {
-     "file": "pictures/magical-adventures/Magical-Adventures/091-The-Acorn-Key.webp",
-     "name": "The Acorn Key",
-     "group": "Magical Adventures",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/magical-adventures/Magical-Adventures/092-Lantern-Spirits.webp",
-     "name": "Lantern Spirits",
-     "group": "Magical Adventures",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
      "file": "pictures/magical-adventures/Magical-Adventures/093-Treasure-Trouble.webp",
      "name": "Treasure Trouble",
-     "group": "Magical Adventures",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/magical-adventures/Magical-Adventures/094-Cloud-Ferry.webp",
-     "name": "Cloud Ferry",
      "group": "Magical Adventures",
      "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
      "model": "Astra 6.3 Medium"
@@ -792,13 +631,6 @@
     {
      "file": "pictures/magical-adventures/Magical-Adventures/106-Bridge-of-Stars.webp",
      "name": "Bridge of Stars",
-     "group": "Magical Adventures",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/magical-adventures/Magical-Adventures/107-Library-Tree.webp",
-     "name": "Library Tree",
      "group": "Magical Adventures",
      "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
      "model": "Astra 6.3 Medium"
@@ -911,20 +743,6 @@
     {
      "file": "pictures/wizard-academy/Wizard-Academy/156-Library-Escape.webp",
      "name": "Library Escape",
-     "group": "Wizard Academy",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/wizard-academy/Wizard-Academy/157-Snow-Globe.webp",
-     "name": "Snow Globe",
-     "group": "Wizard Academy",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/wizard-academy/Wizard-Academy/158-Levitation-Exam.webp",
-     "name": "Levitation Exam",
      "group": "Wizard Academy",
      "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
      "model": "Astra 6.3 Medium"
@@ -1084,13 +902,6 @@
      "model": "Astra 6.3 Medium"
     },
     {
-     "file": "pictures/cyberpunk-gryt/Cyberpunk-Gryt/117-Drone-Delivery.webp",
-     "name": "Drone Delivery",
-     "group": "Cyberpunk Gryt",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
      "file": "pictures/cyberpunk-gryt/Cyberpunk-Gryt/118-Rain-Crossing.webp",
      "name": "Rain Crossing",
      "group": "Cyberpunk Gryt",
@@ -1126,13 +937,6 @@
      "model": "Astra 6.3 Medium"
     },
     {
-     "file": "pictures/cyberpunk-gryt/Cyberpunk-Gryt/123-Neon-Skaters.webp",
-     "name": "Neon Skaters",
-     "group": "Cyberpunk Gryt",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
      "file": "pictures/cyberpunk-gryt/Cyberpunk-Gryt/124-Night-Mechanic.webp",
      "name": "Night Mechanic",
      "group": "Cyberpunk Gryt",
@@ -1140,36 +944,8 @@
      "model": "Astra 6.3 Medium"
     },
     {
-     "file": "pictures/cyberpunk-gryt/Cyberpunk-Gryt/125-Bubble-Tea.webp",
-     "name": "Bubble Tea",
-     "group": "Cyberpunk Gryt",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
      "file": "pictures/cyberpunk-gryt/Cyberpunk-Gryt/126-Sky-Race.webp",
      "name": "Sky Race",
-     "group": "Cyberpunk Gryt",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/cyberpunk-gryt/Cyberpunk-Gryt/127-Moon-Hotel.webp",
-     "name": "Moon Hotel",
-     "group": "Cyberpunk Gryt",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/cyberpunk-gryt/Cyberpunk-Gryt/128-Vinyl-District.webp",
-     "name": "Vinyl District",
-     "group": "Cyberpunk Gryt",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/cyberpunk-gryt/Cyberpunk-Gryt/129-Last-Train.webp",
-     "name": "Last Train",
      "group": "Cyberpunk Gryt",
      "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
      "model": "Astra 6.3 Medium"
@@ -1224,20 +1000,6 @@
      "model": "Astra 6.3 Medium"
     },
     {
-     "file": "pictures/space-adventures/Space-Adventures/135-Star-Nursery.webp",
-     "name": "Star Nursery",
-     "group": "Space Adventures",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/space-adventures/Space-Adventures/136-Comet-Ride.webp",
-     "name": "Comet Ride",
-     "group": "Space Adventures",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
      "file": "pictures/space-adventures/Space-Adventures/137-Red-Planet-Rover.webp",
      "name": "Red Planet Rover",
      "group": "Space Adventures",
@@ -1245,29 +1007,8 @@
      "model": "Astra 6.3 Medium"
     },
     {
-     "file": "pictures/space-adventures/Space-Adventures/138-Laundry-in-Orbit.webp",
-     "name": "Laundry in Orbit",
-     "group": "Space Adventures",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/space-adventures/Space-Adventures/139-Alien-Florist.webp",
-     "name": "Alien Florist",
-     "group": "Space Adventures",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
      "file": "pictures/space-adventures/Space-Adventures/140-Cosmic-Post.webp",
      "name": "Cosmic Post",
-     "group": "Space Adventures",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/space-adventures/Space-Adventures/141-Sleep-Pods.webp",
-     "name": "Sleep Pods",
      "group": "Space Adventures",
      "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
      "model": "Astra 6.3 Medium"
@@ -1282,13 +1023,6 @@
     {
      "file": "pictures/space-adventures/Space-Adventures/143-Saturn-Lighthouse.webp",
      "name": "Saturn Lighthouse",
-     "group": "Space Adventures",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/space-adventures/Space-Adventures/144-Meteor-Shower.webp",
-     "name": "Meteor Shower",
      "group": "Space Adventures",
      "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
      "model": "Astra 6.3 Medium"
@@ -1317,13 +1051,6 @@
     {
      "file": "pictures/around-the-world/Around-the-World/171-Kyoto.webp",
      "name": "Kyoto",
-     "group": "Around the World",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/around-the-world/Around-the-World/172-Tokyo-Ramen.webp",
-     "name": "Tokyo Ramen",
      "group": "Around the World",
      "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
      "model": "Astra 6.3 Medium"
@@ -1413,43 +1140,8 @@
      "model": "Astra 6.3 Medium"
     },
     {
-     "file": "pictures/around-the-world/Around-the-World/185-Tulip-Fields.webp",
-     "name": "Tulip Fields",
-     "group": "Around the World",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/around-the-world/Around-the-World/186-Amsterdam.webp",
-     "name": "Amsterdam",
-     "group": "Around the World",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/around-the-world/Around-the-World/187-Highland-Piper.webp",
-     "name": "Highland Piper",
-     "group": "Around the World",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/around-the-world/Around-the-World/188-Loch-Surprise.webp",
-     "name": "Loch Surprise",
-     "group": "Around the World",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
      "file": "pictures/around-the-world/Around-the-World/189-Oaxaca.webp",
      "name": "Oaxaca",
-     "group": "Around the World",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/around-the-world/Around-the-World/190-Mexico-City.webp",
-     "name": "Mexico City",
      "group": "Around the World",
      "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
      "model": "Astra 6.3 Medium"
@@ -1504,20 +1196,6 @@
      "model": "Astra 6.3 Medium"
     },
     {
-     "file": "pictures/celebrations/Celebrations/196-Diwali.webp",
-     "name": "Diwali",
-     "group": "Celebrations",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/celebrations/Celebrations/197-Lantern-Festival.webp",
-     "name": "Lantern Festival",
-     "group": "Celebrations",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
      "file": "pictures/celebrations/Celebrations/198-Hanami.webp",
      "name": "Hanami",
      "group": "Celebrations",
@@ -1527,27 +1205,6 @@
     {
      "file": "pictures/celebrations/Celebrations/199-Dia-de-los-Muertos.webp",
      "name": "Dia de los Muertos",
-     "group": "Celebrations",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/celebrations/Celebrations/200-Hanukkah.webp",
-     "name": "Hanukkah",
-     "group": "Celebrations",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/celebrations/Celebrations/201-Eid.webp",
-     "name": "Eid",
-     "group": "Celebrations",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/celebrations/Celebrations/202-Carnival.webp",
-     "name": "Carnival",
      "group": "Celebrations",
      "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
      "model": "Astra 6.3 Medium"
@@ -1597,13 +1254,6 @@
     {
      "file": "pictures/celebrations/Celebrations/209-Welcome-Baby.webp",
      "name": "Welcome Baby",
-     "group": "Celebrations",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/celebrations/Celebrations/210-Pride.webp",
-     "name": "Pride",
      "group": "Celebrations",
      "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
      "model": "Astra 6.3 Medium"
@@ -1693,13 +1343,6 @@
      "model": "Astra 6.3 Medium"
     },
     {
-     "file": "pictures/little-gryts/Little-Gryts/221-First-Haircut.webp",
-     "name": "First Haircut",
-     "group": "Little Gryts",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
      "file": "pictures/little-gryts/Little-Gryts/222-Bath-Fleet.webp",
      "name": "Bath Fleet",
      "group": "Little Gryts",
@@ -1728,36 +1371,8 @@
      "model": "Astra 6.3 Medium"
     },
     {
-     "file": "pictures/little-gryts/Little-Gryts/226-Dance-Class.webp",
-     "name": "Dance Class",
-     "group": "Little Gryts",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/little-gryts/Little-Gryts/227-Lost-Sock.webp",
-     "name": "Lost Sock",
-     "group": "Little Gryts",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/little-gryts/Little-Gryts/228-Mud-Pies.webp",
-     "name": "Mud Pies",
-     "group": "Little Gryts",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
      "file": "pictures/little-gryts/Little-Gryts/229-Baby-Steps.webp",
      "name": "Baby Steps",
-     "group": "Little Gryts",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/little-gryts/Little-Gryts/230-Goodnight-Moon.webp",
-     "name": "Goodnight Moon",
      "group": "Little Gryts",
      "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
      "model": "Astra 6.3 Medium"
@@ -1791,13 +1406,6 @@
      "model": "Astra 6.3 Medium"
     },
     {
-     "file": "pictures/gryt-after-dark/Gryt-After-Dark/233-Corner-Shop.webp",
-     "name": "Corner Shop",
-     "group": "Gryt After Dark",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
      "file": "pictures/gryt-after-dark/Gryt-After-Dark/234-Stargazers.webp",
      "name": "Stargazers",
      "group": "Gryt After Dark",
@@ -1819,22 +1427,8 @@
      "model": "Astra 6.3 Medium"
     },
     {
-     "file": "pictures/gryt-after-dark/Gryt-After-Dark/237-Secret-Chapter.webp",
-     "name": "Secret Chapter",
-     "group": "Gryt After Dark",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
      "file": "pictures/gryt-after-dark/Gryt-After-Dark/238-Thunder-Window.webp",
      "name": "Thunder Window",
-     "group": "Gryt After Dark",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/gryt-after-dark/Gryt-After-Dark/239-Night-Nurses.webp",
-     "name": "Night Nurses",
      "group": "Gryt After Dark",
      "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
      "model": "Astra 6.3 Medium"
@@ -1889,29 +1483,8 @@
      "model": "Astra 6.3 Medium"
     },
     {
-     "file": "pictures/gryt-after-dark/Gryt-After-Dark/247-Projection-Booth.webp",
-     "name": "Projection Booth",
-     "group": "Gryt After Dark",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/gryt-after-dark/Gryt-After-Dark/248-Bridge-Keeper.webp",
-     "name": "Bridge Keeper",
-     "group": "Gryt After Dark",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
      "file": "pictures/gryt-after-dark/Gryt-After-Dark/249-Meteor-Picnic.webp",
      "name": "Meteor Picnic",
-     "group": "Gryt After Dark",
-     "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
-     "model": "Astra 6.3 Medium"
-    },
-    {
-     "file": "pictures/gryt-after-dark/Gryt-After-Dark/250-Before-Sunrise.webp",
-     "name": "Before Sunrise",
      "group": "Gryt After Dark",
      "prompt": "That is great, lets do all of them?\nbtw youa re making a hude mistake in your generations. We have other eyes than this...\nThey dont smile at all times?\nyou can see all possible expresisons hats and so on here https://ui.gryt.chat/avatars maybe go take a look, memorize or so and use them?\nand keep the same drawing style..\nNo nevermind, go through them and tweak I guess.",
      "model": "Astra 6.3 Medium"

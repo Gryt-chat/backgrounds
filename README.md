@@ -21,23 +21,23 @@ Background pictures for the shared browser in [Gryt](https://gryt.chat). Whoever
 
 | Pack | Pictures | What's in it |
 | --- | --- | --- |
-| Gryt City | 50 | A year in the owls' town, in five groups: City, Spring, Summer, Autumn and Winter |
-| Medieval Kingdom | 20 | Knights, feasts and a pillow siege |
-| Nordic Fantasy | 20 | Fjords, trolls and a sleepy dragon |
-| Magical Adventures | 20 | Lantern spirits, a cloud ferry and doors to other places |
-| Wizard Academy | 15 | Broom practice and potions that go wrong |
+| Gryt City | 42 | A year in the owls' town, in five groups: City, Spring, Summer, Autumn and Winter |
+| Medieval Kingdom | 11 | Knights, feasts and a pillow siege |
+| Nordic Fantasy | 17 | Fjords, trolls and a sleepy dragon |
+| Magical Adventures | 16 | A moon orchard, a pocket storm and doors to other places |
+| Wizard Academy | 13 | Broom practice and potions that go wrong |
 | Pirates | 10 | Treasure maps, crabs and a friendly octopus |
-| Cyberpunk Gryt | 20 | Neon, rain and noodles |
-| Space Adventures | 15 | Moon picnics and laundry in orbit |
-| Around the World | 20 | From Kyoto to Mexico City |
-| Celebrations | 20 | Holidays and big days, 17 May and Diwali among them |
-| Little Gryts | 20 | The owlets, from kindergarten to bedtime |
-| Gryt After Dark | 20 | Night shifts, stargazing and late trains |
+| Cyberpunk Gryt | 14 | Neon, rain and noodles |
+| Space Adventures | 9 | Moon picnics and skating on the rings |
+| Around the World | 14 | From Kyoto to Oaxaca |
+| Celebrations | 14 | Holidays and big days, 17 May and Midsummer among them |
+| Little Gryts | 15 | The owlets, from kindergarten to bedtime |
+| Gryt After Dark | 14 | Night shifts, stargazing and late trains |
 
 ## What's in here
 
 - `packs.json` lists each pack and, for every picture, its file, name, group, prompt and the model that made it.
-- `pictures/<pack>/` has the pictures as WebP, 1672×941 (four of them are a pixel narrower).
+- `pictures/<pack>/` has the pictures as WebP, 1672×941 (three of them are a pixel narrower).
 - `prompts/` has everything that went into making them.
 - `scripts/build-zips.py` makes the release zips, one per group. When you add a pack in the server settings, your server downloads them. It checks each one against a sha256 it already knows before it keeps any of it.
 

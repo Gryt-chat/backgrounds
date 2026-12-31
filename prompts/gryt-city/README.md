@@ -1,6 +1,6 @@
 # How the pictures were made
 
-All 250 pictures came out of one chat with Astra 6.3 Medium. This page goes through the chat in order. We've quoted our messages as we wrote them, typos included.
+All the pictures came out of one chat with Astra 6.3 Medium. It made 250, and we picked the 189 that are here. This page goes through the chat in order. We've quoted our messages as we wrote them, typos included.
 
 ## What went in
 
