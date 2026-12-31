@@ -1,6 +1,6 @@
 # How the pictures were made
 
-All the pictures came out of one chat with Astra 6.3 Medium. It made 250, and we picked the 189 that are here. This page goes through the chat in order. We've quoted our messages as we wrote them, typos included.
+All the pictures came out of one chat with Astra 6.3 Medium. It made 250, and we picked the 189 that are here. We wrote the first prompts, then let the model come up with a lot of scenes on its own and paint them. These are the messages that mattered, typos included. Some are shortened.
 
 ## What went in
 
@@ -52,8 +52,6 @@ No nevermind, go through them and tweak I guess.
 ```
 Btw I actually think the city pack is quite trash. Can we redo it entirely? you dont have to follow their prompts, I want you to decide what they should include... Based on your later generations now, they are all fantastic.
 ```
-
-We've left out the messages about zip files and carrying on, and the one where we asked for more topics.
 
 ## Who did what
 
