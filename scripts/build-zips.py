@@ -8,8 +8,9 @@ import zipfile
 pack, out = sys.argv[1], sys.argv[2]
 base = os.path.join("pictures", pack)
 os.makedirs(out, exist_ok=True)
-for group in sorted(os.listdir(base)):
-    path = os.path.join(out, f"{pack}-{group.lower()}.zip")
+groups = sorted(os.listdir(base))
+for group in groups:
+    path = os.path.join(out, f"{pack}.zip" if len(groups) == 1 else f"{pack}-{group.lower()}.zip")
     with zipfile.ZipFile(path, "w", zipfile.ZIP_STORED) as z:
         for name in sorted(os.listdir(os.path.join(base, group))):
             info = zipfile.ZipInfo(f"{group}/{name}", date_time=(2026, 12, 30, 0, 0, 0))
